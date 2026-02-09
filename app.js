@@ -1,5 +1,3 @@
-// Katelyn Thomas - N01102409 - Lab 2b
-
 const express = require('express');
 const fs = require('fs').promises;
 
